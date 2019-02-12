@@ -1,0 +1,14 @@
+Welcome to the Fish-Science-Management wiki!
+
+**Background**
+
+This project contains the various portions of my independent research project and will be used for me to organize the portions of the project. The project is for NRC 571 Fisheries Science and Management at the University of Massachusetts Amherst. My professor for the coarse is Dr. Adrian Jordaan and the Teaching Assistant is Lian Guo lguo.
+
+The purpose of my project is to convert some of the examples from Malcolm Haddon's _Modelling and Quantitative Methods in Fisheries_ (2011, 2nd Ed.) from Excel-based projects to R-based projects. I will also be using Derek H. Ogle's _Introductory Fisheries Analyses with R_ (2016) to assist me with this project.
+
+**Project Layout**
+
+My intent is to organize this project into 5 different sections (laid out below). These categories may need to be changed and will be as necessary.
+
+1.  
+
