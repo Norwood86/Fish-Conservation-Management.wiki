@@ -16,6 +16,9 @@ My intent is to organize this project into 5 different sections (laid out below)
 1. Reviewed: I have received feedback on this portion of the project but have not yet finalized the files or submitted them.
 1. Completed: This portion of the project is finished and ready to be submitted.
 
+**Questions**
+
+* In the exercise for Table 3.1, the Excel version of this project has the user use a Solver Function. Does R automatically perform this function? Or is this a function that can performed through an R command?
 
 
 
